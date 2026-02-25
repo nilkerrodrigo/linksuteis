@@ -3,31 +3,31 @@ import { motion } from 'motion/react';
 const links = [
   {
     id: 'parceiro',
-    url: '#',
+    url: 'https://captura.life360parceiros.com.br/',
     image: 'http://life360parceiros.com.br/wp-content/uploads/2026/02/quero-ser-parceiro-life.png',
     alt: 'Quero ser Parceiro Life',
   },
   {
     id: 'empreendedor',
-    url: '#',
+    url: 'https://parceiros.life360parceiros.com.br/#plans',
     image: 'http://life360parceiros.com.br/wp-content/uploads/2026/02/quero-ser-empreendedor.png',
     alt: 'Quero ser Empreendedor',
   },
   {
     id: 'business',
-    url: '#',
+    url: 'https://parceiros.life360parceiros.com.br/#plans',
     image: 'http://life360parceiros.com.br/wp-content/uploads/2026/02/quero-ser-business.png',
     alt: 'Quero ser Business',
   },
   {
     id: 'plataforma',
-    url: '#',
+    url: 'https://parceiros.life360parceiros.com.br/',
     image: 'http://life360parceiros.com.br/wp-content/uploads/2026/02/conheca-na-plataforma.png',
     alt: 'Conheça na Plataforma',
   },
   {
     id: 'comunidade',
-    url: '#',
+    url: 'https://chat.whatsapp.com/G720XYiM1I2HMMB20nMwX6',
     image: 'http://life360parceiros.com.br/wp-content/uploads/2026/02/comunidade.png',
     alt: 'Comunidade',
   },
